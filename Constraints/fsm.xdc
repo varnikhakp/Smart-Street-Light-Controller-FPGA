@@ -1,0 +1,15 @@
+set_property PACKAGE_PIN F14 [get_ports clk]
+set_property PACKAGE_PIN J2 [get_ports rst]
+set_property PACKAGE_PIN K1 [get_ports ldr]
+set_property PACKAGE_PIN K2 [get_ports pir]
+set_property PACKAGE_PIN G2 [get_ports {light[1]}]
+set_property PACKAGE_PIN G1 [get_ports {light[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {light[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {light[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports clk]
+set_property IOSTANDARD LVCMOS33 [get_ports ldr]
+set_property IOSTANDARD LVCMOS33 [get_ports pir]
+set_property IOSTANDARD LVCMOS33 [get_ports rst]
+
+
+create_clock -period 10.000 -name sys_clk [get_ports clk]
